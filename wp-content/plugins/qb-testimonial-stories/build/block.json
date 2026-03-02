@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "vital/qb-testimonial-stories",
+  "version": "0.1.0",
+  "title": "Testimonial Slider",
+  "icon": "format-status",
+  "category": "widgets",
+  "example": {},
+  "textdomain": "qb-testimonial-stories",
+  "attributes": {
+    "qbt_slidesPerView": {
+      "type": "int",
+      "default": 1
+    },
+    "qbt_autoplay": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_autoplayDelay": {
+      "type": "int",
+      "default": 3000
+    },
+    "qbt_verticalAlign": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_loop": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_pauseOnMouseEnter": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_centeredSlides": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_hasOverflowVisible": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_hasNavigation": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_hasPagination": {
+      "type": "bool",
+      "default": false
+    },
+    "qbt_advancedSettings": {
+      "type": "string"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "script": "file:./frontend.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "keywords": [
+    "testimonial"
+  ]
+}

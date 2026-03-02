@@ -1,0 +1,33 @@
+body {
+	--wp--custom--colors--body: #000000;
+	--wp--custom--colors--button-bg: #FF7200;
+	--wp--preset--shadow--natural: rgba(149, 157, 165, 0.2) 0 8px 24px;
+	overflow-x: hidden;
+}
+
+a {
+	text-decoration: none;
+
+	&:hover {
+		color: var(--wp--preset--color--light-orange);
+	}
+}
+
+a[href] {
+	cursor: pointer;
+}
+
+a[href='#'] {
+	pointer-events: none;
+}
+
+p {
+	a {
+		color: var(--wp--preset--color--light-orange);
+		text-decoration: underline;
+
+		&:hover {
+			text-decoration: none;
+		}
+	}
+}

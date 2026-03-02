@@ -1,0 +1,19 @@
+{
+	"name": "mandytechnologies/qb-featured-image-focal-point",
+	"description": "Add a FocalPointPicker field to Document Settings to specify a point on the Featured Image.",
+	"keywords": ["wordpress", "social", "sharing"],
+	"type": "wordpress-plugin",
+	"homepage": "https://github.com/mandytechnologies/skeletor-featured-image-focal-point",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "Quick Build",
+			"email": "info@mandytechnologies.com",
+            "homepage": "https://www.quickbuildwebsite.com/"
+		}
+	],
+	"require": {
+		"php": ">=5.3.2",
+		"composer/installers": "~1.0"
+	}
+}

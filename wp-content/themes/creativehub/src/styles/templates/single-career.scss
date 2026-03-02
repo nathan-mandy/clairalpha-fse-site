@@ -1,0 +1,124 @@
+//stylelint-disable all
+.career-container {
+	display: grid;
+	margin-top: 4rem;
+	margin-bottom: 4rem;
+    grid-template-columns: 400px 1fr;
+	gap: var(--wp--style--block-gap);
+
+	@include respond-to($large, max) {
+		margin-top: var(--wp--style--block-gap);
+		grid-template-columns: 1fr;
+	}
+}
+
+.career-sidebar {
+
+	@include respond-to($large, min) {
+		position: sticky;
+		top: calc(var(--header-height) + 30px);
+		height: fit-content;
+	}
+
+	.career-sidebar-content {
+		padding: var(--wp--style--block-gap);
+		border-radius: 8px;
+		box-shadow: var(--wp--preset--shadow--natural);
+
+		.wp-block-heading {
+			margin-top: 0px;
+		}
+	}
+
+	.career-location {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
+}
+
+.related-job-container {
+	.related-desc {
+		max-width: var(--wp--custom--container-width--small);
+		margin: 0 auto;
+		margin-bottom: 3rem;
+	}
+}
+
+.related-job-grid {
+    display: flex;
+	justify-content: center;
+    gap: var(--wp--style--block-gap);
+
+	@include respond-to($medium + 50px, max) {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include respond-to($xsmall + 100px, max) {
+		display: flex;
+		flex-direction: column;
+	}
+}
+
+.job-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: calc(25% - 15px);
+	padding: clamp(1.25rem, 0.769rem + 1.923vw, 2.5rem) 20px;
+	border-radius: 8px;
+	box-shadow: var(--wp--preset--shadow--natural);
+
+	@include respond-to($medium + 50px, max) {
+		width: 100%;
+	}
+
+	h5 {
+		margin: 20px 0;
+		text-align: center;
+	}
+
+	.wp-block-button__link {
+		padding-top: 0;
+		padding-right: 8px;
+		padding-bottom: 0;
+	}
+
+	.wp-block-buttons {
+		margin-top: auto !important;
+	}
+}
+
+.wp-block-columns.career-popup-content {
+	margin-bottom: 0;
+	padding: 20px;
+
+	@include respond-to($large - 100px, max) {
+		flex-direction: column !important;
+
+		.career-popup-banner{
+			display: none;
+		}
+	}
+
+	.forminator-merge-tags {
+		font-size: 12px;
+	}
+}
+
+.career-landing-page {
+	.modaal-wrapper .modaal-close {
+		position: absolute;
+		top: 5px;
+		right: 10px;
+
+		&::before,
+		&::after {
+			width: 3px;
+			border-radius: 0;
+			background: var(--wp--preset--color--dark-gray);
+		}
+	}
+}

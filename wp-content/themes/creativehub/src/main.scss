@@ -1,0 +1,34 @@
+@import '../../skeletor-core/assets/src/styles/base/mixins.scss';
+@import '../../skeletor-core/assets/src/styles/base/maps.scss';
+
+//Base
+@import 'styles/base/core.scss';
+@import 'styles/base/base.scss';
+@import 'styles/base/dark-theme.scss';
+
+// Core Blocks
+@import 'styles/blocks/core/button.scss';
+@import 'styles/blocks/core/blockquote.scss';
+@import 'styles/blocks/core/post-card.scss';
+@import 'styles/blocks/core/heading.scss';
+@import 'styles/blocks/core/list.scss';
+
+// Blocks
+@import 'styles/blocks/forminator-form.scss';
+@import 'styles/blocks/modaal-popup.scss';
+@import 'styles/blocks/accordion.scss';
+
+// Partials
+@import 'styles/partials/header.scss';
+@import 'styles/partials/footer.scss';
+@import 'styles/partials/main-menu.scss';
+
+// Templates
+@import 'styles/templates/archive-filter.scss';
+@import 'styles/templates/archive-post.scss';
+@import 'styles/templates/archive-pagination.scss';
+@import 'styles/templates/pattern.scss';
+@import 'styles/templates/single-post.scss';
+@import 'styles/templates/single-career.scss';
+@import 'styles/templates/portfolio.scss';
+@import 'styles/templates/new-pattern.scss';

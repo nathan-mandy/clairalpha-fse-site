@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 59.65 66.32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="33.16" x2="33.13" y2="33.16" gradientUnits="userSpaceOnUse">
+      <stop offset=".01" stop-color="#d93955"/>
+      <stop offset=".14" stop-color="#b84e6b"/>
+      <stop offset=".33" stop-color="#8c6b8a"/>
+      <stop offset=".52" stop-color="#6a82a3"/>
+      <stop offset=".7" stop-color="#5192b4"/>
+      <stop offset=".87" stop-color="#429cbf"/>
+      <stop offset="1" stop-color="#3da0c3"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="26.52" y1="33.16" x2="59.65" y2="33.16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d93955"/>
+      <stop offset=".03" stop-color="#d23d59"/>
+      <stop offset=".37" stop-color="#926786"/>
+      <stop offset=".66" stop-color="#6486a7"/>
+      <stop offset=".87" stop-color="#4798bb"/>
+      <stop offset="1" stop-color="#3da0c3"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="_1nN2sV.tif" data-name="1nN2sV.tif">
+      <g>
+        <polygon class="cls-2" points=".21 66.32 0 66.32 0 46.21 13.25 33.05 0 19.89 0 0 33.13 33.08 .21 66.32"/>
+        <polygon class="cls-1" points="26.72 66.32 26.52 66.32 26.56 46.36 39.77 33.05 26.52 19.79 26.52 0 59.65 33.08 26.72 66.32"/>
+      </g>
+    </g>
+  </g>
+</svg>

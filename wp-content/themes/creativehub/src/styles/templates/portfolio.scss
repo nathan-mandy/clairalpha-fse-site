@@ -1,0 +1,150 @@
+//stylelint-disable all
+.post-type-portfolio,
+.tax-portfolio_category {
+	.project-container {
+		width: 100%;
+	}
+}
+
+.portfolio-archive-section {
+	margin-bottom: calc(var(--wp--style--block-gap) * 2);
+	padding: 0px;
+
+	.portfolio-category {
+		display: flex;
+    	align-items: center;
+		border-bottom: 1px solid var(--wp--preset--color--light-grey);
+    	gap: var(--wp--style--block-gap);
+
+		@include respond-to($small, max) {
+			flex-direction: column;
+			border-bottom: none;
+			gap: 1rem;
+		}
+
+		li {
+			width: 100%;
+			padding-left: 0;
+
+			&::before {
+				display: none;
+			}
+		}
+
+		a {
+			display: block;
+			width: 100%;
+			font-size: var(--wp--preset--font-size--large);
+			font-weight: var(--wp--custom--font-weight--semibold);
+			text-align: center;
+
+			@include respond-to($medium + 50px, max) {
+				font-size: 1rem;
+			}
+		}
+
+		li + li {
+			margin-top: 0px;
+		}
+	}
+
+	.active {
+    	padding: 8px 0;
+		border-bottom: 2.5px solid var(--wp--preset--color--secondary);
+		background: var(--wp--preset--color--whitish-gray);
+		color: var(--wp--preset--color--secondary);
+	}
+}
+
+.project-detail-card {
+	align-self: unset !important;
+	overflow: unset;
+
+	.sticky-content {
+		position: sticky;
+		top: calc(var(--header-height) + 30px);
+		padding-top: var(--wp--preset--spacing--50);
+		padding-right: var(--wp--preset--spacing--50);
+		padding-bottom: var(--wp--preset--spacing--50);
+		padding-left: var(--wp--preset--spacing--50);
+		box-shadow: var(--wp--preset--shadow--natural);
+	}
+}
+
+.related-project-container {
+	.related-desc {
+		max-width: var(--wp--custom--container-width--small);
+		margin: 0 auto;
+		margin-bottom: 3rem;
+	}
+}
+
+.related-project-grid {
+    display: flex;
+	justify-content: center;
+    gap: var(--wp--style--block-gap);
+
+	@include respond-to($medium + 50px, max) {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+	}
+
+	@include respond-to($xsmall + 100px, max) {
+		display: flex;
+		flex-direction: column;
+	}
+}
+
+.project-container {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: calc(33.33% - 15px);
+	border-radius: 8px;
+	box-shadow: var(--wp--preset--shadow--natural);
+
+	@include respond-to($medium + 50px, max) {
+		width: 100%;
+	}
+
+	img {
+		width: 100%;
+		max-width: 100%;
+		object-fit: cover;
+	}
+
+	h5 {
+		margin: 0;
+		color: var(--wp--preset--color--white);
+		text-align: center;
+	}
+
+	p {
+		margin: 0;
+	}
+
+	.project-card-content {
+		width: 100%;
+		margin-top: auto !important;
+		padding: 1.25rem;
+		background: var(--wp--preset--color--secondary);
+		color: var(--wp--preset--color--white);
+		text-align: center;
+	}
+
+	.wp-block-button-fill {
+		color: transparent;
+		font-size: 0;
+
+		&::before {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			content: '';
+		}
+	}
+}

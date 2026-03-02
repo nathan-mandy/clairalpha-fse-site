@@ -1,0 +1,27 @@
+<div class="event-card">
+	<a href="{{{href}}}" class="event-read-more-cover" aria-label="Read more about {{{title}}}">
+		<div class="card-image">
+			{{{image}}}
+			{{# categories.0}}
+				<aside class="card-terms">
+					{{#categories}}
+					<div class="card-term blog-post-term-category">
+						{{{ name }}}
+					</div>
+					{{/categories}}
+				</aside>
+			{{/ categories.0}}
+		</div>
+		<div class="card-content">
+			{{#title}}<h4 class="post-title">{{{.}}}</h4>{{/title}}
+			{{#content}}<p>{{{.}}}..</p>{{/content}}
+            {{#event_date}}<p>{{{.}}}..</p>{{/event_date}}
+            {{#event_location}}<p>{{{.}}}..</p>{{/event_location}}
+			<div class="wp-block-button is-style-text">
+				<div class="wp-block-button__link">
+					<span>{{{ cta }}}</span>
+				</div>
+			</div>
+		</div>
+	</a>
+</div>

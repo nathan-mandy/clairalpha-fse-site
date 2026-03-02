@@ -1,0 +1,5 @@
+{
+    "title": "My Custom Pattern",
+    "content": "<!-- wp:paragraph --><p>This is a custom pattern content.</p><!-- /wp:paragraph -->",
+    "syncStatus": "unsynced"
+}

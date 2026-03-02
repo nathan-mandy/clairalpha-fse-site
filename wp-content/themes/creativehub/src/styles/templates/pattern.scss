@@ -1,0 +1,228 @@
+//stylelint-disable all
+.block-pattern-about-company {
+	.wp-block-cover {
+		width: 80%;
+		max-width: 80%;
+		overflow: unset;
+
+		@include respond-to($large - 1px, max) {
+			width: 100%;
+			max-width: 100%;
+		}
+
+		.wp-block-cover__image-background {
+			border-radius: 12px;
+		}
+	}
+
+	.wp-block-cover__inner-container {
+		position: absolute;
+		right: -80px;
+		bottom: 50px;
+		width: calc(var(--wp--custom--container-width--xsmall) - 200px);
+
+		@include respond-to($large - 1px, max) {
+			position: relative;
+			right: 0;
+			bottom: 0;
+		}
+	}
+}
+
+// Our Service Section
+.payroll-software-section {
+	.payroll-cover-section {
+		.is-content-justification-right {
+			flex-direction: row-reverse;
+		}
+
+		.wp-block-cover {
+            display: none;
+            margin-top: 0;
+			overflow: visible;
+
+			@include respond-to($medium, max) {
+				min-height: 450px;
+			}
+
+            &:first-child {
+                display: block;
+            }
+		}
+
+		.wp-block-cover__inner-container {
+			position: absolute;
+			bottom: 30px;
+			left: 30px;
+
+			@include respond-to($xlarge - 150px, min) {
+				bottom: 60px;
+				left: -160px;
+			}
+
+			@include respond-to($xsmall + 120px, max) {
+				bottom: 20px;
+				left: 20px;
+			}
+
+			ul li {
+				margin-top: 8px;
+			}
+		}
+
+		.wp-block-cover__image-background {
+			border-radius: 10px;
+		}
+	}
+
+	.payroll-software-lists {
+		.wp-block-heading {
+            cursor: pointer;
+
+			&:hover {
+				color: var(--wp--preset--color--light-orange);
+			}
+
+            &.active {
+                color: var(--wp--preset--color--light-orange);
+            }
+		}
+	}
+}
+
+//Charging solutions businesse section 
+.block-pattern-business-section {
+	.charging-solution-position-group {
+		position: relative;
+		left: -60px;
+
+		@include respond-to($large, max) {
+			left: 15px;
+		}
+
+		@include respond-to($medium, max) {
+			left: unset;
+		}
+	}
+}
+
+//Are you ready section 
+.block-pattern-are-you-ready {
+	.wp-block-cover {
+		max-width: 400px;
+		overflow: unset;
+
+		@include respond-to($medium, max) {
+			width: 100%;
+			max-width: 100%;
+		}
+	}
+
+	.wp-block-cover__inner-container {
+		position: absolute;
+		right: -50px;
+		bottom: 0;
+		width: 300px;
+
+		@include respond-to($medium, max) {
+			right: 0;
+			width: auto;
+		}
+	}
+}
+
+//Why Choose Us Section 
+.block-pattern-overlay-two-column {
+
+	.pattern-column-overlay {
+		position: relative;
+		z-index: 1;
+
+		.wp-block-cover__image-background {
+			height: 100%;
+		}
+
+		.wp-block-cover__inner-container {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: calc( var(--wp--custom--container-width--xsmall) - 150px);
+
+			@include respond-to($medium, max) {
+				position: relative;
+			}
+		}
+	}
+}
+
+// Helping All Types Of Industries!
+.column-industry-slider {
+	.swiper {
+		.swiper-button-prev {
+			right: 80px;
+			left: auto;
+		}
+
+		.swiper-button-next {
+    		right: 10px;
+		}
+
+		.swiper-button-prev,
+		.swiper-button-next {
+    		top: -60px;
+		}
+	}
+}
+
+// Three Column – Testimonial Slider 
+.ready-testimonial-slider {
+
+	.swiper-pagination {
+		bottom: -30px !important;
+	}
+
+	.swiper-pagination-bullet {
+		width: 10px;
+		height: 3px;
+		opacity: 1;
+		border-radius: 50px;
+		background: var(--wp--preset--color--white);
+
+		&.swiper-pagination-bullet-active {
+			width: 36px;
+		}
+	}
+}
+
+//Swiper Slider – Full width slider 
+.industry-cards {
+	.has-wp-block-mandy-swiper {
+		overflow: hidden;
+	}
+}
+
+//Media and text with image on the left
+.full-width-image-content {
+	.wp-block-media-text__content {
+		padding: 0;
+		margin-left: -100px;
+
+		@include respond-to($medium, max) {
+			margin-left: 0px;
+		}
+	}
+}
+
+// Two Column Overlay Section - WHAT WE DO
+.two-column-overlay-section {
+	.overlay-group-left {
+		position: relative;
+		margin-left: -100px;
+		top: 50px;
+
+		@include respond-to($medium, max) {
+			margin-left: 0px;
+			top: 0;
+		}
+	}
+}
