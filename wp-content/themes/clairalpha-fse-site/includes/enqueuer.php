@@ -36,8 +36,7 @@ class Enqueuer
 	public static function enqueue_scripts()
 	{
 		// Enque website font family
-		wp_enqueue_style('Manrope-font', 'https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
-		wp_enqueue_style('Poppins-font', 'https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+		wp_enqueue_style('Plus Jakarta Sans-font', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
 
 		// Modaal POPUP
 		wp_enqueue_script('modaal-js', 'https://cdn.jsdelivr.net/npm/modaal@0.4.4/dist/js/modaal.min.js', array('jquery'), '0.4.4', true);
