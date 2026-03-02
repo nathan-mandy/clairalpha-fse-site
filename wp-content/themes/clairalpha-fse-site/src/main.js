@@ -1,0 +1,9 @@
+import './scripts/archive-blog';
+import './scripts/backtotop';
+import './scripts/mandy-swiper';
+import './scripts/modaal-popup';
+import './scripts/payroll-section';
+import './scripts/theme-customiz';
+import './scripts/time-line';
+import './scripts/readmore-section';
+import './scripts/progress-bar';
