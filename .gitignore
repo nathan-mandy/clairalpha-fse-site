@@ -14,7 +14,7 @@ wp-content/themes/*
 
 # Exclude our project's theme
 !wp-content/themes/skeletor-core/
-!wp-content/themes/creativehub/
+!wp-content/themes/clairalpha-fse-site/
 
 # Ignore all dotfiles except ours
 .*
